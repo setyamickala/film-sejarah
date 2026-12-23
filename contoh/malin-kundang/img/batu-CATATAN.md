@@ -1,0 +1,1 @@
+Bukan arahan gambar: img/batu.jpg adalah bingkai terakhir klip E4 (ffmpeg -sseof -0.3 -i klip/E4.mp4 -frames:v 1 img/batu.jpg), dipakai sebagai rujukan supaya batu di klip E6 dan F1 sama dengan batu di E4.

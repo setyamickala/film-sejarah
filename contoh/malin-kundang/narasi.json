@@ -1,0 +1,65 @@
+{
+ "bahasa": "id",
+ "teks": {
+  "H2": "Seorang ibu baru saja mengutuk anaknya sendiri.",
+  "H3": "Dan ia punya alasan.",
+  "A1": "Pantai Air Manis, Sumatera Barat. Dahulu kala.",
+  "A2": "Mande Rubayah hidup dari laut, dan ia miskin.",
+  "A3": "Yang ia punya hanya satu: anak laki-lakinya.",
+  "A4": "Namanya Malin. Cerdas, keras kepala, tidak bisa diam.",
+  "A8": "Luka itu meninggalkan bekas di lengannya. Ibunya hafal bentuknya.",
+  "A11": "Ia berbohong. Hampir setiap malam.",
+  "B1": "Malin tumbuh besar. Dan kampung itu terlalu kecil untuknya.",
+  "B5": "Kapal itu berangkat.",
+  "B6": "Mande Rubayah berdiri di pantai sampai layarnya hilang.",
+  "B7": "Besok ia datang lagi. Lusa juga. Bertahun-tahun.",
+  "C1": "Di negeri seberang, Malin bekerja lebih keras dari siapa pun.",
+  "C2": "Dari kuli, ia menjadi saudagar.",
+  "C3": "Ia menikahi putri seorang terpandang.",
+  "C6": "Itu kebohongan pertamanya. Bukan yang terakhir.",
+  "C7": "Lalu suatu hari, kapalnya berlabuh di pantai yang ia kenal.",
+  "D10": "Kapal itu angkat sauh hari itu juga.",
+  "E2": "Badai datang tanpa peringatan.",
+  "E5": "Pagi harinya, laut tenang.",
+  "E6": "Dan Malin, bersujud di pasir, tidak pernah bangun lagi.",
+  "F1": "Di Pantai Air Manis, Padang, ada batu berbentuk orang bersujud.",
+  "F2": "Batu itu dipahat seniman pada seribu sembilan ratus delapan puluhan. Ceritanya jauh lebih tua.",
+  "F3": "Dan setiap anak di negeri ini tahu kenapa cerita itu terus diceritakan."
+ },
+ "rekaman": [
+  {
+   "berkas": "audio/narasi/rekam-1.mp3",
+   "kalimat": [
+    "H2",
+    "H3",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A8",
+    "A11",
+    "B1",
+    "B5",
+    "B6",
+    "B7"
+   ]
+  },
+  {
+   "berkas": "audio/narasi/rekam-2.mp3",
+   "kalimat": [
+    "C1",
+    "C2",
+    "C3",
+    "C6",
+    "C7",
+    "D10",
+    "E2",
+    "E5",
+    "E6",
+    "F1",
+    "F2",
+    "F3"
+   ]
+  }
+ ]
+}

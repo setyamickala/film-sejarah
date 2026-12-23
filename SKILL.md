@@ -4,7 +4,7 @@ description: Bikin film sinematik 60 detik sampai 10 menit (sejarah, kerajaan, t
 license: MIT
 compatibility: Butuh komputer dengan Node 18+, Python 3, ffmpeg, Chrome atau Chromium, dan paket puppeteer-core, serta akses jaringan ke endpoint kompatibel OpenAI yang punya model video, gambar, dan teks. Agent yang tidak bisa menjalankan perintah (asisten obrolan) memakai OBROLAN.md: ia menulis data filmnya, perakitan dijalankan di komputer.
 metadata:
-  version: "1.6.0"
+  version: "1.7.0"
   language: id
 ---
 
@@ -23,7 +23,7 @@ proyek/
 
 Agent yang tidak bisa menjalankan perintah di komputer (asisten obrolan): pakai `OBROLAN.md`, bukan file ini.
 
-Mulai dari contoh yang paling mirip permintaan: `contoh/mataram` dan `contoh/giyanti` (cerita bertulis), `contoh/sambernyawa` (trailer bioskop), `contoh/sangkuriang` (film cerita 2 menit dengan lembar tokoh, rasio 21:9, dan musik Sunda), `contoh/sangkuriang-10` (film 10 menit yang dipandu narator; lihat "Film panjang" di `panduan/cerita.md`). Salin foldernya, ganti isinya.
+Mulai dari contoh yang paling mirip permintaan: `contoh/mataram` dan `contoh/giyanti` (cerita bertulis), `contoh/sambernyawa` (trailer bioskop), `contoh/sangkuriang` (film cerita 2 menit dengan lembar tokoh, rasio 21:9, dan musik Sunda), `contoh/sangkuriang-10` (film 10 menit yang dipandu narator; lihat "Film panjang" di `panduan/cerita.md`), `contoh/malin-kundang` (film 5 menit dengan kait, perkenalan tokoh, dialog yang diucapkan tokoh, dan musik Minang; contoh paling baru). Salin foldernya, ganti isinya.
 
 ## Alur kerja
 

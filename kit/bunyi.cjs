@@ -53,6 +53,30 @@ function sulingSunda(t0, frasa, vol) { let t = t0; frasa.forEach(([lar, n, okt, 
 const dongSunda = (t0, vol) => put(t0, .34, t => (Math.sin(TAU * (62 * t + 46 * (t < .13 ? t * t / .26 : t - .065))) + .25 * Math.sin(TAU * 220 * t) * Math.exp(-t * 30)) * Math.exp(-t * 9) * vol, -.08, .14);
 // lesung: alu kayu menumbuk lesung (tutunggulan)
 const lesung = (t0, vol, pan = 0) => { let lp = 0; put(t0, .22, t => { lp += .3 * ((rnd() * 2 - 1) - lp); return (Math.sin(TAU * (190 * t - 120 * t * t)) * Math.exp(-t * 26) + .6 * Math.sin(TAU * 410 * t) * Math.exp(-t * 60) + lp * 1.2 * Math.exp(-t * 70)) * vol; }, pan, .35); };
+// ---- Minang: talempong, saluang, rabab pasisia, gandang tambua dan tasa. Laras MINANG adalah pendekatan (laras talempong tradisi berbeda di tiap nagari).
+const MINANG = { 1: 0, 2: 200, 3: 300, 4: 500, 5: 700, 6: 800, 7: 1000 }, M = MINANG;
+// talempong: gong kecil perunggu dipukul kayu, terang dan pendek
+function talempong(t0, lar, n, okt, vol, pan = 0) { const f = hz(lar, n, okt); put(t0, 1.1, t => (Math.sin(TAU * f * t) + .42 * Math.sin(TAU * f * 2.01 * t) * Math.exp(-t * 7) + .22 * Math.sin(TAU * f * 2.92 * t) * Math.exp(-t * 14) + .12 * Math.sin(TAU * f * 4.3 * t) * Math.exp(-t * 26)) * Math.exp(-t * 5.5) * vol, pan, .3); }
+// urutan nada tersambung (untuk saluang dan rabab). frasa: [[laras, n, oktaf, lama, hias?], ..]; n 0 = diam
+function jalur(frasa) { const nada = frasa.map(([lar, n, okt, d, hias]) => ({ f: n ? hz(lar, n, okt) : 0, d, hias })), mulai = []; let acc = 0; for (const x of nada) { mulai.push(acc); acc += x.d; } return { nada, mulai, tot: acc }; }
+// saluang: suling bambu panjang yang sangat bernapas; nada disambung dengan seretan, getar lambat, jentikan (garitiak) di awal nada berhias
+function saluang(t0, frasa, vol, pan = -.1) { const { nada, mulai, tot } = jalur(frasa), ph = rnd() * 6, kg = 1 - Math.exp(-1 / (SR * .035)); let fase = 0, b1 = 0, b2 = 0, i = 0, fNow = (nada.find(x => x.f) || { f: 294 }).f, g = 0;
+  put(t0, tot + .3, x => { while (i < nada.length - 1 && x >= mulai[i + 1]) i++; const nd = nada[i], lx = x - mulai[i]; if (nd.f) fNow += (nd.f - fNow) * kg; g += ((nd.f ? 1 : 0) - g) * .0015;
+    const hias = nd.hias && lx < .05 ? 1.122 : 1, getar = 1 + .013 * Math.sin(TAU * 4.6 * x + ph) * Math.min(1, lx / .35); fase += TAU * fNow * hias * getar / SR;
+    const nz = rnd() * 2 - 1; b1 += .3 * (nz - b1); b2 += .08 * (b1 - b2);
+    const e = Math.min(1, x / .12) * Math.min(1, Math.max(0, (tot + .3 - x) / .3)) * (.8 + .2 * Math.sin(Math.PI * Math.min(1, lx / nd.d)));
+    return ((Math.sin(fase) + .18 * Math.sin(2 * fase) + .05 * Math.sin(3 * fase)) * .8 + (b1 - b2) * 2.4) * e * g * vol; }, pan, .65); }
+// rabab pasisia: biola pesisir yang digesek, sengau, getar lebar, nada diseret
+function rabab(t0, frasa, vol, pan = .15) { const { nada, mulai, tot } = jalur(frasa), ph = rnd() * 6, kg = 1 - Math.exp(-1 / (SR * .05)); let p1 = 0, p2 = 0, lp = 0, lp2 = 0, i = 0, fNow = (nada.find(x => x.f) || { f: 294 }).f, g = 0;
+  put(t0, tot + .25, x => { while (i < nada.length - 1 && x >= mulai[i + 1]) i++; const nd = nada[i], lx = x - mulai[i]; if (nd.f) fNow += (nd.f - fNow) * kg; g += ((nd.f ? 1 : 0) - g) * .002;
+    const getar = 1 + .019 * Math.sin(TAU * 5.6 * x + ph) * Math.min(1, lx / .25); p1 += fNow * getar / SR; p2 += fNow * getar * 2.004 / SR;
+    const s = 2 * (p1 - Math.floor(p1 + .5)) + .3 * 2 * (p2 - Math.floor(p2 + .5)) + (rnd() * 2 - 1) * .05; lp += .22 * (s - lp); lp2 += .22 * (lp - lp2);
+    const e = Math.min(1, x / .09) * Math.min(1, Math.max(0, (tot + .25 - x) / .22)) * (.72 + .28 * Math.min(1, lx / .09));
+    return (lp2 * .85 + (lp - lp2) * .9) * e * g * vol; }, pan, .5); }
+// gandang tambua (besar, dalam) dan tasa (kecil, nyaring); gulung = pukulan tasa beruntun
+const tambua = (t0, vol) => { let lp = 0; put(t0, .8, t => { lp += .1 * ((rnd() * 2 - 1) - lp); return (Math.sin(TAU * (72 * t - 26 * t * t)) * Math.exp(-t * 6.5) + lp * 1.3 * Math.exp(-t * 34)) * vol; }, 0, .2); };
+const tasa = (t0, vol, pan = .2) => { let lp = 0, hp = 0; put(t0, .16, t => { const x = rnd() * 2 - 1; lp += .5 * (x - lp); hp = x - lp; return (hp * .8 * Math.exp(-t * 46) + Math.sin(TAU * 430 * t) * .5 * Math.exp(-t * 38)) * vol; }, pan, .18); };
+const gulung = (t0, len, vol, rapat = .0625) => { for (let t = 0, k = 0; t < len; t += rapat, k++) tasa(t0 + t, vol * (.45 + .55 * t / len) * (k % 4 === 0 ? 1.25 : 1), k % 2 ? .3 : .1); };
 function gema(X, off) { const out = new Float64Array(N), CB = [1687, 1601, 2053, 2251].map(v => v + off), bf = CB.map(n => new Float64Array(n)), ix = [0, 0, 0, 0], lpf = [0, 0, 0, 0];
   const AP = [347 + off, 113 + off], ab = AP.map(n => new Float64Array(n)), ai = [0, 0];
   for (let i = 0; i < N; i++) { let s = 0; for (let c = 0; c < 4; c++) { const y = bf[c][ix[c]]; lpf[c] += .35 * (y - lpf[c]); bf[c][ix[c]] = X[i] + lpf[c] * .86; ix[c] = (ix[c] + 1) % CB[c]; s += y; } s *= .25;
@@ -65,5 +89,5 @@ function selesai(berkas) { const GL = gema(SL, 0), GR = gema(SRV, 37), OL = new 
   buf.write('RIFF', 0); buf.writeUInt32LE(36 + n * 4, 4); buf.write('WAVEfmt ', 8); buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(2, 22); buf.writeUInt32LE(SR, 24); buf.writeUInt32LE(SR * 4, 28); buf.writeUInt16LE(4, 32); buf.writeUInt16LE(16, 34); buf.write('data', 36); buf.writeUInt32LE(n * 4, 40);
   for (let i = 0; i < n; i++) { buf.writeInt16LE(Math.round(OL[i] * k * 32767), 44 + i * 4); buf.writeInt16LE(Math.round(OR[i] * k * 32767), 46 + i * 4); }
   fs.writeFileSync(berkas, buf); return puncak; }
-return { put, hz, rnd, PELOG, SLENDRO, P, S, TAU, SR, gongAgeng, kempul, kenong, kethuk, saron, bonang, gender, suling, dong, tung, tak, bedug, hantam, naik, desir, dengung, senar, braam, petik, angin, tembak, salvo, detak, DEGUNG, D, kacapi, ngaras, sulingSunda, dongSunda, lesung, selesai };
+return { put, hz, rnd, PELOG, SLENDRO, P, S, TAU, SR, gongAgeng, kempul, kenong, kethuk, saron, bonang, gender, suling, dong, tung, tak, bedug, hantam, naik, desir, dengung, senar, braam, petik, angin, tembak, salvo, detak, DEGUNG, D, kacapi, ngaras, sulingSunda, dongSunda, lesung, MINANG, M, talempong, saluang, rabab, tambua, tasa, gulung, selesai };
 };

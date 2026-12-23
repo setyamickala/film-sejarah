@@ -16,7 +16,7 @@ Semua bingkai di atas adalah ilustrasi AI dari film contoh di `contoh/`.
 | Lembar tokoh dan gambar diam | model gambar |
 | Cek fakta, cerita, arahan klip, susunan adegan | agent |
 | Potongan, gerak lambat, teks, kartu judul, rasio 21:9 | kode (`kit/film.js`, Canvas 2D, dirender Chrome tanpa layar) |
-| Musik: gamelan Jawa, degung dan kacapi suling Sunda, lapisan trailer | kode (`kit/bunyi.cjs`, disintesis, tanpa sampel) |
+| Musik: gamelan Jawa, degung dan kacapi suling Sunda, talempong-saluang-rabab Minang, lapisan trailer | kode (`kit/bunyi.cjs`, disintesis, tanpa sampel) |
 | Narator (opsional) | rekaman dari layanan suara apa pun, dipotong per kalimat oleh `scripts/potong-narasi.py` |
 | Dialog tokoh (opsional) | ucapan di dalam klip, dicampur lewat jalur `dialog` supaya musik menunduk |
 | Campuran suara −14 LUFS dan pemeriksaan file jadi | kode (`scripts/campur.py`, `scripts/cek.sh`) |
@@ -94,6 +94,7 @@ Tiap contoh adalah film lengkap sebagai data (arahan, susunan, partitur), tanpa 
 | `contoh/sambernyawa` | trailer bioskop, kartu hitam | 60 detik |
 | `contoh/sangkuriang` | film cerita 21:9, lembar tokoh, musik Sunda, narator | 2 menit |
 | `contoh/sangkuriang-10` | film panjang yang dipandu narator, 91 adegan | 10 menit |
+| `contoh/malin-kundang` | kait, perkenalan tokoh, 21 kalimat dialog yang diucapkan tokoh, musik Minang | 5 menit |
 
 ## Biaya
 
@@ -110,7 +111,8 @@ Kalikan dengan harga per detik di penyedia kamu. `python3 scripts/klip.py biaya 
 ## Status uji
 
 - Diuji dari awal sampai MP4 dengan Claude Code di macOS, lewat perantara kompatibel OpenAI. Kelima film contoh dibuat dengan cara ini.
-- **Belum diuji:** tokoh yang berbicara di klip (panduannya ada, tapi semua film contoh dibuat tanpa ucapan), dijalankan oleh Muse Code dan oleh OpenAI Codex (formatnya mengikuti spesifikasi Agent Skills), dialek API resmi Meta di `klip.py` (ditulis dari dokumennya), dan huruf di luar macOS (isi `huruf` di `film.json`).
+- Tokoh yang berbicara di klip teruji di `contoh/malin-kundang` (bahasa Indonesia, 21 klip, semuanya sesuai naskah).
+- **Belum diuji:** dijalankan oleh Muse Code dan oleh OpenAI Codex (formatnya mengikuti spesifikasi Agent Skills), dialek API resmi Meta di `klip.py` (ditulis dari dokumennya), dan huruf di luar macOS (isi `huruf` di `film.json`).
 
 Laporan dari yang mencoba di agent atau sistem lain sangat diterima lewat Issues.
 
@@ -127,4 +129,4 @@ Laporan dari yang mencoba di agent atau sistem lain sangat diterima lewat Issues
 
 ## Isi repo
 
-`SKILL.md` petunjuk utama · `AGENTS.md` pintu masuk untuk agent yang membaca AGENTS.md · `OBROLAN.md` versi tempel · `kit/` mesin film, pustaka bunyi, perender · `scripts/` klip, gambar, siapkan, narasi, campur, cek · `panduan/` cerita, arahan, data film, musik, pemeriksaan · `contoh/` lima film · `templat/` proyek kosong.
+`SKILL.md` petunjuk utama · `AGENTS.md` pintu masuk untuk agent yang membaca AGENTS.md · `OBROLAN.md` versi tempel · `kit/` mesin film, pustaka bunyi, perender · `scripts/` klip, gambar, siapkan, narasi, campur, cek · `panduan/` cerita, arahan, data film, musik, pemeriksaan · `contoh/` enam film · `templat/` proyek kosong.

@@ -50,6 +50,7 @@ Teks di atas adegan: `[mulai, akhir, gaya, utama, kecil]`. `|` memecah baris.
 | `baris` | Kalimat di sepertiga bawah, boleh dua baris, + keterangan kecil |
 | `tegas` | Kalimat pendek besar |
 | `nama` | Nama tokoh atau tanggal + keterangan |
+| `ucap` | Kalimat yang diucapkan tokoh: huruf biasa di bagian bawah, `kecil` = nama penutur di atasnya |
 | `akhir` | Judul penutup + satu kalimat |
 
 ## Kunci lain

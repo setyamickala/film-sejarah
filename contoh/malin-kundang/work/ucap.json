@@ -1,0 +1,142 @@
+{
+ "A10": {
+  "awal": 1.8,
+  "akhir": 3.12,
+  "terdengar": "mak sudah kenyang",
+  "naskah": "Mak sudah kenyang.",
+  "mirip": 1.0
+ },
+ "A12": {
+  "awal": 2.52,
+  "akhir": 5.66,
+  "terdengar": "suatu hari malin beli kapal sebesar itu mak",
+  "naskah": "Suatu hari, Malin beli kapal sebesar itu, Mak.",
+  "mirip": 1.0
+ },
+ "B3": {
+  "awal": 0.8,
+  "akhir": 4.5,
+  "terdengar": "mak tidak butuh harta mak butuh kau pulang",
+  "naskah": "Mak tidak butuh harta. Mak butuh kau pulang.",
+  "mirip": 1.0
+ },
+ "E4": {
+  "awal": 1.94,
+  "akhir": 8.98,
+  "terdengar": "mak ampuni aku mak",
+  "naskah": "Mak! Ampuni aku, Mak!",
+  "mirip": 1.0
+ },
+ "A6": {
+  "awal": 1.98,
+  "akhir": 2.68,
+  "terdengar": "sakit nak",
+  "naskah": "Sakit, Nak?",
+  "mirip": 1.0
+ },
+ "A7": {
+  "awal": 1.68,
+  "akhir": 4.1,
+  "terdengar": "tidak mak malin kuat",
+  "naskah": "Tidak, Mak. Malin kuat.",
+  "mirip": 1.0
+ },
+ "A9": {
+  "awal": 0.28,
+  "akhir": 3.4,
+  "terdengar": "mak tidak makan",
+  "naskah": "Mak tidak makan?",
+  "mirip": 1.0
+ },
+ "B2": {
+  "awal": 1.1,
+  "akhir": 4.9,
+  "terdengar": "ijinkan aku merantau mak aku akan pulang membawa harta",
+  "naskah": "Izinkan aku merantau, Mak. Aku akan pulang membawa harta.",
+  "mirip": 0.98
+ },
+ "B4": {
+  "awal": 1.18,
+  "akhir": 3.44,
+  "terdengar": "aku janji mak",
+  "naskah": "Aku janji, Mak.",
+  "mirip": 1.0
+ },
+ "B8": {
+  "awal": 1.5,
+  "akhir": 3.82,
+  "terdengar": "kau lihat anakku malin namanya",
+  "naskah": "Kau lihat anakku? Malin namanya.",
+  "mirip": 1.0
+ },
+ "C4": {
+  "awal": 1.36,
+  "akhir": 2.8,
+  "terdengar": "orangtuamu di mana malin",
+  "naskah": "Orang tuamu di mana, Malin?",
+  "mirip": 0.98
+ },
+ "C5": {
+  "awal": 1.68,
+  "akhir": 2.92,
+  "terdengar": "sudah tiada keduanya",
+  "naskah": "Sudah tiada. Keduanya.",
+  "mirip": 1.0
+ },
+ "D1": {
+  "awal": 1.58,
+  "akhir": 5.2,
+  "terdengar": "mande malin pulang kapalnya besar sekali",
+  "naskah": "Mande! Malin pulang! Kapalnya besar sekali!",
+  "mirip": 1.0
+ },
+ "D3": {
+  "awal": 1.14,
+  "akhir": 2.98,
+  "terdengar": "malin anakku",
+  "naskah": "Malin! Anakku!",
+  "mirip": 1.0
+ },
+ "D4": {
+  "awal": 0.9,
+  "akhir": 4.98,
+  "terdengar": "bekas luka ini ini kau nak",
+  "naskah": "Bekas luka ini... ini kau, Nak.",
+  "mirip": 1.0
+ },
+ "D5": {
+  "awal": 1.68,
+  "akhir": 4.94,
+  "terdengar": "siapa perempuan ini katamu ibumu sudah tiada",
+  "naskah": "Siapa perempuan ini? Katamu ibumu sudah tiada.",
+  "mirip": 1.0
+ },
+ "D7": {
+  "awal": 2.2,
+  "akhir": 4.24,
+  "terdengar": "aku tidak kenal perempuan ini",
+  "naskah": "Aku tidak kenal perempuan ini.",
+  "mirip": 1.0
+ },
+ "D8": {
+  "awal": 1.48,
+  "akhir": 3.36,
+  "terdengar": "malin ini mak",
+  "naskah": "Malin... ini Mak.",
+  "mirip": 1.0
+ },
+ "D9": {
+  "awal": 0.86,
+  "akhir": 3.34,
+  "terdengar": "ibuku tidak seperti kau pergi",
+  "naskah": "Ibuku tidak seperti engkau. Pergi!",
+  "mirip": 0.95
+ },
+ "D11": {
+  "awal": 1.32,
+  "akhir": 6.76,
+  "terdengar": "ya tuhan kalau dia memang anakku jadikan dia batu",
+  "naskah": "Ya Tuhan... kalau dia memang anakku... jadikan dia batu.",
+  "mirip": 1.0
+ }
+}

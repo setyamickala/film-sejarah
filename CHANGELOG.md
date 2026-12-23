@@ -1,5 +1,12 @@
 # Catatan perubahan
 
+## 1.7.0
+- Contoh `malin-kundang` (5 menit): kait, perkenalan tokoh, 21 kalimat dialog yang diucapkan tokoh di klip, musik Minang.
+- Dialog teruji (bahasa Indonesia): panduan `arahan.md` diperbarui dengan cara mengukur waktu ucapan, pergantian sudut yang disisipkan model, dan rujukan dari bingkai klip.
+- `kit/bunyi.cjs`: laras dan bunyi Minang (talempong, saluang, rabab, tambua, tasa).
+- `kit/film.js`: gaya teks `ucap` untuk kalimat yang diucapkan tokoh.
+- `panduan/musik.md`: melodi tidak main bersamaan dengan narator; cek transkrip per adegan.
+
 ## 1.6.0
 Empat koreksi dari film contoh 10 menit:
 - Kait dan perkenalan tokoh: bagian baru di `panduan/cerita.md` (kait dari puncak cerita, kenalkan tokoh, sebab sebelum akibat) dan butir periksa baru.

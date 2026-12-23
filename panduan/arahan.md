@@ -45,7 +45,7 @@ Tanpa rujukan, wajah tokoh berbeda di tiap klip. Dua cara:
 
 Di adegan penting, tokohnya sendiri yang bicara dan memperlihatkan emosinya. Koreksi pada film contoh 10 menit: semua klipnya ditulis "no speech", sehingga seluruh cerita dibawa narator.
 
-**Belum teruji saat panduan ini ditulis:** ucapan berbahasa Indonesia dari model video. Karena itu **tes satu klip berdialog dulu**, transkrip suaranya, dan minta user mendengarnya sebelum menulis sisanya.
+**Teruji di `contoh/malin-kundang`** (Muse Video 2 lewat perantara, bahasa Indonesia): 21 klip berdialog, semuanya mengucapkan kalimatnya sesuai naskah pada percobaan pertama, dengan gerak bibir dan emosi yang terlihat. Tetap **tes satu klip berdialog dulu** di tiap proyek, transkrip suaranya, dan minta user mendengarnya sebelum menulis sisanya: model lain atau bahasa lain bisa berbeda.
 
 - **Satu klip, satu penutur, satu kalimat pendek**: paling banyak sekitar 10 kata untuk klip 5 detik. Percakapan dibuat dengan memotong bolak-balik: ia bicara, potong, lawannya menjawab.
 - **Tulis ucapannya persis dalam tanda kutip**, dengan bahasa dan cara mengucapkannya: `She says in Indonesian, in a low trembling voice: "Kau anakku, Sangkuriang."`
@@ -53,6 +53,9 @@ Di adegan penting, tokohnya sendiri yang bicara dan memperlihatkan emosinya. Kor
 - **Penutup suara** diganti: "Her spoken line and natural location sound only: no music."
 - Sesudah `siapkan.sh`, **cocokkan transkrip suara klip dengan kalimat yang kamu tulis**. Kata atau bahasanya salah: jangan pakai suaranya (pakai gambarnya di bawah narator), atau tulis ulang arahannya. Membuat ulang klip berarti bayar lagi: tanya user dulu.
 - Kalimat yang diucapkan tetap ditulis di layar (`teks`), supaya film terbaca tanpa suara.
+- **Kapan ucapannya mulai dan selesai** diukur dari tenaga suara di pita 250 sampai 3.500 Hz, bukan dari waktu kata whisper (terlalu kasar untuk klip pendek). Potong klipnya sekitar 0,85 detik sebelum ucapan sampai 1,2 detik sesudahnya, dan putar dengan kecepatan asli: gerak lambat merusak gerak bibir. Di adegan bising (badai) ukur dengan mata dari lembar bingkai.
+- Model kadang **menyisipkan pergantian sudut kamera** di dalam satu klip. Cari dengan `ffmpeg -i klip/X.mp4 -vf "select=gt(scene\,0.32),showinfo" -an -f null -` dan putuskan: dipakai sebagai potongan, atau dihindari.
+- **Benda yang harus sama di beberapa klip** (di contoh: batu Malin): ambil satu bingkai dari klip pertama sebagai gambar rujukan klip berikutnya (`ffmpeg -sseof -0.3 -i klip/E4.mp4 -frames:v 1 img/batu.jpg`).
 - Di `campur.json` masukkan sebagai `dialog`, bukan `suasana`, supaya musik menunduk saat tokoh bicara (`panduan/musik.md`).
 - Kalau ucapan dari model video tidak layak: rekam kalimat tokoh dengan layanan suara (satu suara per tokoh, sebut biayanya dulu), dan pilih gambar yang bibirnya tidak jelas terlihat (dari samping, dari belakang, wajah dalam bayangan).
 - **Tokoh sejarah nyata:** ucapan rekaan tidak disajikan sebagai kutipan. Pakai ucapan yang ada sumbernya, atau beri keterangan "dialog rekaan". Untuk legenda dan cerita rakyat, dialog rekaan wajar.

@@ -51,6 +51,10 @@ Untuk `senar`, `braam`, dan `petik`, `n` biasa berarti nada pelog. Untuk laras l
 
 Contoh lengkap: `contoh/mataram/musik.cjs` (gamelan), `contoh/sambernyawa/musik.cjs` (hibrida).
 
+## Ansambel Minang
+
+`bunyi.cjs` membawa laras `MINANG` (alias `M`, pendekatan: laras talempong tradisi berbeda di tiap nagari) dan lima bunyi: `talempong(t, M, n, oktaf, keras, pan)`, `saluang(t, frasa, keras)` dan `rabab(t, frasa, keras)` (frasa: `[[M, n, oktaf, lama, hias?], ..]`, nada tersambung dengan seretan), `tambua(t, keras)`, `tasa(t, keras)`, dan `gulung(t, lama, keras)`. Pola talempong tiga lapis (anak, induak, paningkah) ada di `contoh/malin-kundang/musik.cjs`. Semua bunyi ini tiruan sintetis dan belum dinilai oleh pemain musik Minang: katakan itu ke user.
+
 ## Suara asli klip
 
 `scripts/siapkan.sh` melaporkan keras tiap klip dan, kalau whisper tersedia, tebakan isinya.
@@ -81,6 +85,8 @@ Kamu tidak bisa mendengar hasilnya. Katakan itu ke user dan minta dia menonton d
 
 Koreksi pada film contoh 10 menit: "musik backsound-nya kurang". Di film itu narasi hampir tanpa jeda dan `tunduk` dinaikkan ke rasio 9 demi satu kalimat, sehingga musik menunduk hampir sepanjang film. Yang dipegang:
 
+- **Melodi tidak boleh main bersamaan dengan narator.** Saat narator bicara hanya dasar (talempong, kacapi, nada panjang); suling, saluang, atau rabab baru masuk sesudah kalimat selesai dan mengisi jedanya. Di `contoh/malin-kundang` melodi rabab yang main bersama narator membuat satu kalimat hilang dari transkrip campuran akhir; lihat fungsi `mel` di `musik.cjs` contoh itu.
+- Patokan terukur dari contoh itu: musik di jeda sekitar 1,5 sampai 3 dB di bawah narator. Cek dengan mentranskrip **tiap adegan** dari `audio/final.wav` (bukan seluruh film sekaligus: whisper melompati kalimat yang tertutup tanpa memberi tahu).
 - `tunduk` mulai dari rasio 4 sampai 5. Jangan menaikkannya untuk seluruh film demi satu kalimat.
 - Beri musik ruang: jeda tanpa narasi 1,5 sampai 3 detik tiap beberapa kalimat, dan beberapa adegan tanpa kata sama sekali (pemandangan, perjalanan, puncak emosi).
 - Tiap suasana minimal tiga lapis: nada panjang di bawah, melodi atau petikan di tengah, denyut atau pukulan. Lapisan tengah itulah yang terdengar di pengeras HP; nada rendah saja hilang di sana.

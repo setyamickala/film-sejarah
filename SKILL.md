@@ -4,7 +4,7 @@ description: Bikin film sinematik 60 detik sampai 10 menit (sejarah, kerajaan, t
 license: MIT
 compatibility: Butuh komputer dengan Node 18+, Python 3, ffmpeg, Chrome atau Chromium, dan paket puppeteer-core, serta akses jaringan ke endpoint kompatibel OpenAI yang punya model video, gambar, dan teks. Agent yang tidak bisa menjalankan perintah (asisten obrolan) memakai OBROLAN.md: ia menulis data filmnya, perakitan dijalankan di komputer.
 metadata:
-  version: "1.5.1"
+  version: "1.6.0"
   language: id
 ---
 
@@ -43,6 +43,7 @@ Mulai dari contoh yang paling mirip permintaan: `contoh/mataram` dan `contoh/giy
 
 - **Uang user.** Tiap klip dan gambar memotong saldo. Tes satu dulu, sebut harga, tunggu setuju. Klip yang sudah dikirim tidak dikirim ulang: `tunggu` itu gratis, `kirim` itu bayar lagi.
 - **Kunci.** `OPENAI_API_KEY` dan `OPENAI_BASE_URL` diisi pemilik akun sendiri di lingkungan atau `.env`. Jangan menulis, mencetak, atau memindahkan kunci. Jangan mengirim rahasia atau data pribadi ke endpoint.
+- **Film, bukan gambar bernarasi.** Buka dengan kait dari puncak cerita, kenalkan tiap tokoh (siapa, hubungannya, maunya) sebelum konflik, perlihatkan sebab sebelum akibat, dan di adegan penting biarkan tokohnya sendiri yang bicara (`panduan/cerita.md` bagian 3, "Dialog" di `panduan/arahan.md`). Narator: suara laki-laki dewasa yang berat, gaya dokumenter, dipilih user dari contoh pendek. Musik harus tetap terasa di bawah narator (`panduan/musik.md`).
 - **Fakta.** Sejarah yang salah lebih merusak daripada gambar yang kurang bagus. Klaim populer tanpa sumber tidak masuk teks.
 - **Wajah tokoh sejarah** digambar dari belakang, siluet, atau dalam bayangan. Model kadang tetap memperlihatkan wajah: pilih bagian klip yang tidak, dan kalau terpakai, bilang ke user bahwa itu wajah rekaan.
 - **Tidak ada bahan orang lain.** Semua gambar dan video dibuat baru dari arahan; musik disintesis. Tidak mengunduh foto, cuplikan, atau lagu.

@@ -1,5 +1,12 @@
 # Catatan perubahan
 
+## 1.6.0
+Empat koreksi dari film contoh 10 menit:
+- Kait dan perkenalan tokoh: bagian baru di `panduan/cerita.md` (kait dari puncak cerita, kenalkan tokoh, sebab sebelum akibat) dan butir periksa baru.
+- Narator: suara laki-laki dewasa yang berat, dipilih user dari contoh pendek sebelum merekam.
+- Musik jangan tenggelam: bagian baru di `panduan/musik.md`.
+- Dialog: tokoh berbicara di klip (`panduan/arahan.md`), dan jalur `dialog` di `campur.json` supaya musik menunduk saat tokoh bicara. Ucapan dari model video belum teruji: tes satu klip dulu.
+
 ## 1.5.1
 - Siap untuk GitHub: README baru (cara pasang Claude Code, Muse Code, OpenAI Codex), `package.json` untuk perender, `.gitignore`, gambar contoh di `docs/`.
 - Lisensi MIT.

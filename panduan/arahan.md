@@ -10,7 +10,7 @@ Bentuk arahan (lihat `templat/klip/A.txt`): tulis seperti satu shot, yaitu **sia
 2. **Waktu dan cahaya**: "Night, heavy rain", "Dawn, extreme wide shot".
 3. **Satu kejadian**, dengan subjek, pakaian, dan latar yang konkret. Satu klip, satu kejadian.
 4. **Gerak kamera** yang cocok dengan kejadiannya: "Slow push-in", "Handheld camera", "Low tracking shot". Kamera diam pada adegan lari jarang berhasil.
-5. **Penutup gaya dan suara**: "every object in frame belongs to the period. Natural location sound only: no speech, no music."
+5. **Penutup gaya dan suara**: "every object in frame belongs to the period. Natural location sound only: no speech, no music." Untuk klip tempat tokoh berbicara, penutupnya lain: lihat "Dialog" di bawah.
 
 ### Yang dikatakan panduan resmi Muse Video 2
 
@@ -40,6 +40,22 @@ Tanpa rujukan, wajah tokoh berbeda di tiap klip. Dua cara:
 1. **Dari belakang** (selalu bisa): "seen from behind", "in silhouette", "his face never visible", dengan satu kalimat ciri yang sama persis di tiap arahan (rambut, ikat kepala, warna baju, selempang, senjata). Model kadang tetap memperlihatkan wajah di akhir klip: pilih bagian klip sebelum itu.
 2. **Gambar rujukan** (cara yang dianjurkan): buat satu lembar tokoh dari `templat/img/tokoh.txt` (tokoh yang sama dari depan, samping, dan belakang, latar polos), tulis `img/tokoh.png` di `klip/X.ref`, dan sebut di arahan pada penyebutan pertama: "the prince from @Image1". Kirim rujukan yang sama di **setiap** klip tokoh itu. Sebutkan benda kecil yang harus tetap ada (keris, selempang). Wajah tokoh sejarah tetap rekaan: bilang ke user.
    Teruji di perantara tempat skill ini dibuat: satu klip 21:9 dengan satu lembar tokoh menghasilkan wajah, ikat kepala, pola jaket, selempang, dan keris yang sama dengan rujukannya, dengan harga klip yang sama. Belum diuji: beberapa tokoh sekaligus, dan API resmi Meta.
+
+### Dialog: tokoh yang berbicara
+
+Di adegan penting, tokohnya sendiri yang bicara dan memperlihatkan emosinya. Koreksi pada film contoh 10 menit: semua klipnya ditulis "no speech", sehingga seluruh cerita dibawa narator.
+
+**Belum teruji saat panduan ini ditulis:** ucapan berbahasa Indonesia dari model video. Karena itu **tes satu klip berdialog dulu**, transkrip suaranya, dan minta user mendengarnya sebelum menulis sisanya.
+
+- **Satu klip, satu penutur, satu kalimat pendek**: paling banyak sekitar 10 kata untuk klip 5 detik. Percakapan dibuat dengan memotong bolak-balik: ia bicara, potong, lawannya menjawab.
+- **Tulis ucapannya persis dalam tanda kutip**, dengan bahasa dan cara mengucapkannya: `She says in Indonesian, in a low trembling voice: "Kau anakku, Sangkuriang."`
+- **Gambar dekat atau setengah badan**, wajah ke arah kamera, supaya gerak bibir terlihat. Emosi ditulis sebagai hal yang terlihat: mata berkaca, rahang mengeras, napas tertahan, tangan gemetar.
+- **Penutup suara** diganti: "Her spoken line and natural location sound only: no music."
+- Sesudah `siapkan.sh`, **cocokkan transkrip suara klip dengan kalimat yang kamu tulis**. Kata atau bahasanya salah: jangan pakai suaranya (pakai gambarnya di bawah narator), atau tulis ulang arahannya. Membuat ulang klip berarti bayar lagi: tanya user dulu.
+- Kalimat yang diucapkan tetap ditulis di layar (`teks`), supaya film terbaca tanpa suara.
+- Di `campur.json` masukkan sebagai `dialog`, bukan `suasana`, supaya musik menunduk saat tokoh bicara (`panduan/musik.md`).
+- Kalau ucapan dari model video tidak layak: rekam kalimat tokoh dengan layanan suara (satu suara per tokoh, sebut biayanya dulu), dan pilih gambar yang bibirnya tidak jelas terlihat (dari samping, dari belakang, wajah dalam bayangan).
+- **Tokoh sejarah nyata:** ucapan rekaan tidak disajikan sebagai kutipan. Pakai ucapan yang ada sumbernya, atau beri keterangan "dialog rekaan". Untuk legenda dan cerita rakyat, dialog rekaan wajar.
 
 Lihat isi permintaan tanpa mengirim (gratis): `python3 scripts/klip.py kirim <proyek> A --coba`.
 

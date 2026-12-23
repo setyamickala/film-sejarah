@@ -18,6 +18,7 @@ Semua bingkai di atas adalah ilustrasi AI dari film contoh di `contoh/`.
 | Potongan, gerak lambat, teks, kartu judul, rasio 21:9 | kode (`kit/film.js`, Canvas 2D, dirender Chrome tanpa layar) |
 | Musik: gamelan Jawa, degung dan kacapi suling Sunda, lapisan trailer | kode (`kit/bunyi.cjs`, disintesis, tanpa sampel) |
 | Narator (opsional) | rekaman dari layanan suara apa pun, dipotong per kalimat oleh `scripts/potong-narasi.py` |
+| Dialog tokoh (opsional) | ucapan di dalam klip, dicampur lewat jalur `dialog` supaya musik menunduk |
 | Campuran suara −14 LUFS dan pemeriksaan file jadi | kode (`scripts/campur.py`, `scripts/cek.sh`) |
 
 ## Memasang
@@ -109,7 +110,7 @@ Kalikan dengan harga per detik di penyedia kamu. `python3 scripts/klip.py biaya 
 ## Status uji
 
 - Diuji dari awal sampai MP4 dengan Claude Code di macOS, lewat perantara kompatibel OpenAI. Kelima film contoh dibuat dengan cara ini.
-- **Belum diuji:** dijalankan oleh Muse Code dan oleh OpenAI Codex (formatnya mengikuti spesifikasi Agent Skills), dialek API resmi Meta di `klip.py` (ditulis dari dokumennya), dan huruf di luar macOS (isi `huruf` di `film.json`).
+- **Belum diuji:** tokoh yang berbicara di klip (panduannya ada, tapi semua film contoh dibuat tanpa ucapan), dijalankan oleh Muse Code dan oleh OpenAI Codex (formatnya mengikuti spesifikasi Agent Skills), dialek API resmi Meta di `klip.py` (ditulis dari dokumennya), dan huruf di luar macOS (isi `huruf` di `film.json`).
 
 Laporan dari yang mencoba di agent atau sistem lain sangat diterima lewat Issues.
 

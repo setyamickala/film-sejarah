@@ -169,6 +169,7 @@ bash scripts/cek.sh proyek proyek/out/film.mp4   # lalu kirim work/cek.jpg ke ob
 
 ## Yang wajib dipegang
 
+- **Film, bukan gambar bernarasi.** Lima detik pertama adalah kait dari puncak cerita. Tiap tokoh utama dikenalkan (siapa, hubungannya, maunya) sebelum konflik; sebab diperlihatkan sebelum akibat. Di adegan penting tokohnya sendiri yang bicara: satu klip, satu penutur, satu kalimat pendek dalam tanda kutip dengan bahasanya, gambar dekat, penutup "spoken line and natural location sound only: no music". Narator: suara laki-laki dewasa yang berat, gaya dokumenter, dipilih user dari contoh pendek.
 - Jangan meminta, menulis, atau mengulang kunci API. User mengisinya sendiri di komputernya.
 - Fakta tanpa sumber tidak masuk teks. Sebut mana yang sudah dicek dan mana yang belum.
 - Tidak memakai foto, video, atau musik milik orang lain.

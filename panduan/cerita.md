@@ -1,4 +1,4 @@
-# Cerita: dari fakta ke 60 detik
+# Cerita: dari fakta ke film
 
 ## 1. Cek fakta dulu
 
@@ -22,7 +22,16 @@ Sebelum menulis teks apa pun, cari tiap klaim ke sumber (pencarian web, lalu bac
 | Judul | detik 7, di atas gambar | detik 39, menghantam setelah hening |
 | Musik | gamelan | hibrida: dentum, gesek, braam + gamelan |
 
-## 3. Kerangka waktu
+## 3. Kait, lalu kenalkan tokohnya
+
+Koreksi pada film `contoh/sangkuriang-10`: "kurang hook, belum jelas mereka siapa, langsung loncat ke akibat". Film itu dibuka dengan asal-usul di kayangan dan tokohnya hanya diberi nama kecil di pojok layar. Urutan yang benar:
+
+1. **Kait.** Lima detik pertama (film panjang: sampai 15 detik) berisi adegan paling tegang atau pertanyaan terbesar cerita, diambil dari puncaknya. Bukan asal-usul, bukan pemandangan. Untuk Sangkuriang: perahu ditendang ke langit, lalu "Kenapa seorang anak ingin menikahi ibunya?", baru judul.
+2. **Perkenalan.** Tiap tokoh utama mendapat adegannya sendiri sebelum konflik: wajahnya jelas, namanya di layar (`sup`), dan satu kalimat yang menjawab tiga hal: siapa dia, apa hubungannya dengan tokoh lain, apa yang ia inginkan atau takutkan.
+3. **Sebab sebelum akibat.** Penonton harus sudah tahu apa yang dipertaruhkan sebelum hal buruk terjadi. Ujinya, di tiap adegan akibat: apakah sebabnya sudah **diperlihatkan**? Kalau belum, tambah adegan sebab; kalimat narasi tambahan tidak menggantikannya.
+4. Di film 60 detik, perkenalan cukup satu potongan per tokoh. Di film panjang beri satu sampai dua adegan, dan di salah satunya tokoh itu berbicara sendiri ("Dialog" di `panduan/arahan.md`).
+
+## 4. Kerangka waktu
 
 **Cerita bertulis (60 detik):**
 
@@ -50,7 +59,7 @@ Sebelum menulis teks apa pun, cari tiap klaim ke sumber (pencarian web, lalu bac
 | 54 – 58,3 | Penutup: panel atau gambar terakhir |
 | 58,3 – 60 | Kartu akhir |
 
-## 4. Aturan teks
+## 5. Aturan teks
 
 - Tiap kalimat tampil **minimal 1,4 detik**; dua baris minimal 2,4 detik.
 - **Paling banyak 32 huruf per baris.** Lebih dari itu, pecah jadi dua baris dengan `|` (teks di atas adegan) atau dua butir `baris` (kartu). Mesin mengecilkan baris yang terlalu lebar, tapi teks kecil tidak terbaca di HP.
@@ -60,7 +69,7 @@ Sebelum menulis teks apa pun, cari tiap klaim ke sumber (pencarian web, lalu bac
 - Akhiri dengan sesuatu yang memancing komentar (pertanyaan pilih kubu, atau kalimat untuk orang daerah itu) dan, kalau berseri, "Berikutnya: ...".
 - Bahasa mengikuti penonton. Huruf besar semua untuk kalimat utama; keterangan kecil untuk tempat dan tahun.
 
-## 5. Film panjang (5 sampai 10 menit) yang dipandu narator
+## 6. Film panjang (5 sampai 10 menit) yang dipandu narator
 
 Untuk film panjang, jangan menulis `film.json` dengan tangan. Urutannya dibalik: **narasi dulu, waktu mengikuti narasi.** Contoh lengkap: `contoh/sangkuriang-10`.
 
@@ -71,5 +80,9 @@ Untuk film panjang, jangan menulis `film.json` dengan tangan. Urutannya dibalik:
 5. **Musik dari jadwal**: `musik.cjs` membaca `work/jadwal.json` dan memainkan pola menurut suasana tiap adegan, bukan not demi not.
 6. Klip lama boleh dipakai lagi; satu klip boleh dibelah untuk dua kalimat. Gerak lambat di bawah 0,5 terlihat patah: tambah klip.
 7. Periksa rapat tetap wajib, dan transkrip campuran akhir harus memuat semua kalimat narasi.
+8. **Narator bukan satu-satunya suara.** Di adegan penting (perkenalan, pertengkaran, pengakuan, perpisahan) tokohnya sendiri yang bicara, dan narator diam. Film yang seluruhnya dibawa narator terasa seperti gambar bernarasi.
+9. Sisakan jeda tanpa narasi 1,5 sampai 3 detik tiap beberapa kalimat, supaya musik sempat naik.
+
+`contoh/sangkuriang-10` dibuat sebelum butir 8 dan 9 serta bagian 3 ditulis: pakai cara menyusunnya (`adegan.py`, `susun.py`), bukan pembukanya, dan tambahkan dialog.
 
 Patokan film 10 menit: sekitar 90 adegan, 60 klip baru (400 detik) + klip lama, narasi sekitar 5.600 huruf. Mengunggah video sepanjang ini ke X butuh akun Premium.

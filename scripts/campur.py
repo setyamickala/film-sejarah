@@ -5,7 +5,8 @@
 
 Tiap butir suasana: [klip, mulai_detik, akhir_detik, frame_awal_klip, keras, fade_masuk_detik (opsional)].
 Narator (opsional): "narasi": [["audio/narasi/01.wav", 2.0], ["audio/narasi/02.wav", 7.6, 1.1]] = [berkas, mulai_detik, keras (opsional)].
-Saat narator bicara, musik dan suasana menunduk otomatis; atur dengan "tunduk": {"ambang": 0.03, "rasio": 5} (rasio lebih besar = lebih menunduk).
+Tokoh yang berbicara di klip (opsional): "dialog": [["K12", 31.0, 35.5, 0, 1.4]], bentuk butirnya sama dengan suasana.
+Saat narator atau tokoh bicara, musik dan suasana menunduk otomatis; atur dengan "tunduk": {"ambang": 0.03, "rasio": 5} (rasio lebih besar = lebih menunduk).
 frame_awal_klip sama dengan "geser" potongan itu di film.json, supaya suara dan gambar tetap seiring.
 Keras akhir dipasang dengan gain tetap + pembatas puncak, BUKAN loudnorm: loudnorm meratakan naik turun yang sengaja dibuat.
 Pembatas dipasang di -1,9 dBFS karena pengodean AAC bisa menaikkan puncak sampai sekitar 0,6 dB.
@@ -46,8 +47,8 @@ def main():
         saring.append("[%d:a]atrim=%.4f:%.4f,asetpts=PTS-STARTPTS,afade=t=in:d=%s,afade=t=out:st=%.3f:d=%.3f,volume=%s,adelay=%d:all=1[a%d]" % (n, o, o + d, fade, d - fo, fo, kuat, int(a * 1000), n))
         label.append("[a%d]" % n)
     saring.append("".join(label) + "amix=inputs=%d:normalize=0:duration=first[m]" % len(label))
-    narasi, akhir_campur = cfg.get("narasi", []), "[m]"
-    if narasi:
+    narasi, dialog, akhir_campur = cfg.get("narasi", []), cfg.get("dialog", []), "[m]"
+    if narasi or dialog:
         nl, awal = [], len(label)
         for k, butir in enumerate(narasi):
             berkas, mulai = butir[0], butir[1]
@@ -58,6 +59,17 @@ def main():
             masuk += ["-i", jalur]
             saring.append("[%d:a]aformat=channel_layouts=stereo,volume=%s,adelay=%d:all=1[n%d]" % (awal + k, kuat, int(mulai * 1000), k))
             nl.append("[n%d]" % k)
+        for k, butir in enumerate(dialog):   # ucapan tokoh: ikut jalur suara orang, jadi musik menunduk di bawahnya
+            klip, a, b, geser, kuat = butir[:5]
+            fade = butir[5] if len(butir) > 5 else 0.04
+            wav = os.path.join(proyek, "audio", "klip", klip + ".wav")
+            if not os.path.exists(wav):
+                sys.exit("campur.py: suara klip tidak ada: " + wav)
+            d, o = b - a, geser / fps
+            fo = min(0.18, d / 4)
+            masuk += ["-i", wav]
+            saring.append("[%d:a]aformat=channel_layouts=stereo,atrim=%.4f:%.4f,asetpts=PTS-STARTPTS,afade=t=in:d=%s,afade=t=out:st=%.3f:d=%.3f,volume=%s,adelay=%d:all=1[d%d]" % (awal + len(narasi) + k, o, o + d, fade, d - fo, fo, kuat, int(a * 1000), k))
+            nl.append("[d%d]" % k)
         td = cfg.get("tunduk", {})
         saring.append("".join(nl) + "amix=inputs=%d:normalize=0:duration=longest,apad=whole_dur=%s,asplit=2[nk][nb]" % (len(nl), detik))
         saring.append("[m][nk]sidechaincompress=threshold=%s:ratio=%s:attack=15:release=350[md]" % (td.get("ambang", 0.03), td.get("rasio", 5)))

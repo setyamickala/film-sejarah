@@ -58,18 +58,31 @@ Contoh lengkap: `contoh/mataram/musik.cjs` (gamelan), `contoh/sambernyawa/musik.
 - Klip yang dilaporkan `[MUSIK]`: **jangan dicampur**. Musik bawaannya akan bertabrakan dengan partitur.
 - Klip berisi suara kejadian (tembakan, hujan, api, sorak, robekan): masukkan ke `campur.json` dengan `frame_awal` = `geser` potongannya.
 - Erangan, ucapan yang tidak jelas: lewati.
+- **Klip tempat tokoh berbicara** (lihat "Dialog" di `panduan/arahan.md`): masukkan ke `"dialog"`, dengan bentuk butir yang sama dengan `suasana`: `"dialog": [["K12", 31.0, 35.5, 0, 1.4]]`. Bedanya, musik dan suasana menunduk selama tokoh bicara, seperti di bawah narator. Atur `keras` supaya ucapannya sekitar -17 LUFS (klip yang dilaporkan -23 LUFS pakai 2,0). Jangan menaruh narasi di atas dialog.
 - Atur `keras` supaya suara klip di bawah musik: klip yang aslinya -12 LUFS pakai 0,3 sampai 0,4; yang -25 LUFS pakai 1 sampai 1,5.
 
 ## Narator (opsional)
 
 Narator memakai layanan suara berbayar milik user. **Sebut dulu perkiraan biayanya dan tunggu setuju; rekam satu kali saja.**
 
+**Pilih suaranya bersama user, sebelum merekam naskah.** Patokan untuk film sejarah dan legenda: laki-laki dewasa bersuara berat dan tenang, gaya film dokumenter. Suara pendongeng muda dinilai sebagai titik terlemah film contoh 10 menit. Rekam satu kalimat yang sama dengan dua atau tiga suara (biayanya kecil, tetap sebut dulu), kirim ke user, dan rekam seluruh naskah hanya dengan suara yang ia pilih.
+
 1. Tulis naskah sebagai kalimat pendek, satu kalimat per adegan atau kartu, dengan detik mulainya (`contoh/sangkuriang/naskah-narator.txt`). Hitung kasar 14 huruf per detik; kalimat harus selesai sebelum kalimat berikutnya mulai.
 2. Rekam **satu kali** untuk seluruh naskah, dengan jeda panjang di antara kalimat (di ElevenLabs: `[long pause]`), suara penutur asli bahasanya.
 3. Ratakan keras narator saja (`loudnorm=I=-17` boleh untuk suara orang, tidak untuk musik), cari jeda dengan `silencedetect`, potong per kalimat dengan sisa 0,15 detik di depan dan belakang. `python3 scripts/potong-narasi.py <proyek>` mengerjakan langkah 3 dan 4 sekaligus untuk banyak kalimat, dengan mencocokkan transkrip kata demi kata.
 4. **Cocokkan tiap potong dengan naskah** lewat transkrip (misalnya whisper). Nama diri sering salah ditranskrip; yang dicek adalah kalimatnya lengkap dan urutannya benar.
 5. Isi `campur.json`: `"narasi": [["audio/narasi/01.wav", 2.0], ...]`. `campur.py` menundukkan musik otomatis saat narator bicara.
-6. Transkrip sekali lagi dari `audio/final.wav`: kalau semua kalimat masih terbaca di atas musik, penonton juga bisa mendengarnya. Kalau ada yang hilang, naikkan `"tunduk": {"rasio": 8}`.
+6. Transkrip sekali lagi dari `audio/final.wav`: kalau semua kalimat masih terbaca di atas musik, penonton juga bisa mendengarnya. Kalau satu kalimat hilang, keraskan kalimat itu saja (angka ketiga di butir `narasi`, misalnya 1,25) atau geser waktunya. Menaikkan `tunduk` berlaku untuk seluruh film; lihat "Musik jangan tenggelam".
 7. Kartu teks tetap dipertahankan supaya film terbaca tanpa suara. Simpan juga versi tanpa narator.
 
 Kamu tidak bisa mendengar hasilnya. Katakan itu ke user dan minta dia menonton dengan suara menyala.
+
+## Musik jangan tenggelam
+
+Koreksi pada film contoh 10 menit: "musik backsound-nya kurang". Di film itu narasi hampir tanpa jeda dan `tunduk` dinaikkan ke rasio 9 demi satu kalimat, sehingga musik menunduk hampir sepanjang film. Yang dipegang:
+
+- `tunduk` mulai dari rasio 4 sampai 5. Jangan menaikkannya untuk seluruh film demi satu kalimat.
+- Beri musik ruang: jeda tanpa narasi 1,5 sampai 3 detik tiap beberapa kalimat, dan beberapa adegan tanpa kata sama sekali (pemandangan, perjalanan, puncak emosi).
+- Tiap suasana minimal tiga lapis: nada panjang di bawah, melodi atau petikan di tengah, denyut atau pukulan. Lapisan tengah itulah yang terdengar di pengeras HP; nada rendah saja hilang di sana.
+- Baca tabel keras dari `campur.py`: bagian bernarasi tidak boleh rata. Kalau rata, musiknya tidak ikut bercerita.
+- "Kurang" bisa berarti kurang keras atau kurang ramai. Kalau user hanya bilang kurang, tanyakan yang mana.

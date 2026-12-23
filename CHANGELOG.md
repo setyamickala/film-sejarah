@@ -1,5 +1,9 @@
 # Catatan perubahan
 
+## 1.7.1
+- Halaman depan repo: cuplikan bergerak, film lengkap Malin Kundang versi ringan (`docs/malin-kundang.mp4`), dan dua belas gambar adegan dari awal sampai akhir.
+- Zip skill tidak membawa video dan cuplikan itu, supaya tetap ringan.
+
 ## 1.7.0
 - Contoh `malin-kundang` (5 menit): kait, perkenalan tokoh, 21 kalimat dialog yang diucapkan tokoh di klip, musik Minang.
 - Dialog teruji (bahasa Indonesia): panduan `arahan.md` diperbarui dengan cara mengukur waktu ucapan, pergantian sudut yang disisipkan model, dan rujukan dari bingkai klip.

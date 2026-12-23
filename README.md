@@ -1,12 +1,43 @@
 # film-sejarah
 
-**Skill untuk agent AI (Claude, Muse Code, OpenAI Codex): membuat film sinematik dari klip video AI, 60 detik sampai 10 menit.** Sejarah, kerajaan, tokoh, legenda. Agent mengecek fakta, menulis cerita dan arahan tiap klip, lalu merakit potongan, teks, musik, narator, dan MP4 akhirnya dengan kode.
+**Skill untuk agent AI (Claude, Muse Code, OpenAI Codex): membuat film sinematik dari klip video AI, 60 detik sampai 10 menit.** Sejarah, kerajaan, tokoh, legenda. Agent mengecek fakta, menulis cerita dan arahan tiap klip, lalu merakit potongan, teks, musik, narator, dialog, dan MP4 akhirnya dengan kode.
 
-*An [Agent Skills](https://agentskills.io/specification) package (instructions in Indonesian) that lets a coding agent direct and assemble cinematic short films from AI video clips: fact check, shot prompts, edit, titles, synthesized score, narration mix, and final render.*
+*An [Agent Skills](https://agentskills.io/specification) package (instructions in Indonesian) that lets a coding agent direct and assemble cinematic short films from AI video clips: fact check, shot prompts, spoken dialogue, edit, titles, synthesized score, narration mix, and final render.*
 
-![Enam bingkai dari film contoh](docs/contoh.jpg)
+## Contoh: MALIN KUNDANG, film 5 menit
 
-Semua bingkai di atas adalah ilustrasi AI dari film contoh di `contoh/`.
+<!-- VIDEO-DENGAN-SUARA: sesudah repo ini ada di GitHub, buka README di editor web GitHub, seret file MALIN-KUNDANG-github-10MB.mp4 ke baris kosong di bawah komentar ini, lalu simpan. GitHub mengganti file itu dengan alamat yang bisa diputar langsung di halaman ini. -->
+
+<a href="docs/malin-kundang.mp4"><img src="docs/malin-kundang.webp" alt="Cuplikan film Malin Kundang (klik untuk film lengkap)" width="100%"></a>
+
+**[Film lengkap: docs/malin-kundang.mp4](docs/malin-kundang.mp4)** (4 menit 57 detik, 24 MB, dengan suara). Cuplikan di atas tanpa suara.
+
+Film ini dibuat seluruhnya dengan skill ini: 48 klip video AI, 21 di antaranya berisi tokoh yang berbicara, ditambah narator, teks dialog, dan musik Minang sintetis. Semua datanya (naskah, arahan tiap klip, susunan waktu, partitur) ada di [`contoh/malin-kundang`](contoh/malin-kundang).
+
+<table>
+<tr>
+<td width="33%"><img src="docs/mk-01.jpg" alt="Kait: film dibuka di puncak cerita"><br><sub>1. Kait: film dibuka di puncak cerita</sub></td>
+<td width="33%"><img src="docs/mk-02.jpg" alt="Tokoh dikenalkan dengan nama di layar"><br><sub>2. Tokoh dikenalkan dengan nama di layar</sub></td>
+<td width="33%"><img src="docs/mk-03.jpg" alt="Tokoh berbicara sendiri di dalam klip"><br><sub>3. Tokoh berbicara sendiri di dalam klip</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="docs/mk-04.jpg" alt="Teks dialog dan nama penutur"><br><sub>4. Teks dialog dan nama penutur</sub></td>
+<td width="33%"><img src="docs/mk-05.jpg" alt="Emosi yang terlihat dan terdengar"><br><sub>5. Emosi yang terlihat dan terdengar</sub></td>
+<td width="33%"><img src="docs/mk-06.jpg" alt="Bertahun-tahun menunggu di pantai"><br><sub>6. Bertahun-tahun menunggu di pantai</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="docs/mk-07.jpg" alt="Malin pulang sebagai saudagar"><br><sub>7. Malin pulang sebagai saudagar</sub></td>
+<td width="33%"><img src="docs/mk-08.jpg" alt="Sang ibu mengenali anaknya"><br><sub>8. Sang ibu mengenali anaknya</sub></td>
+<td width="33%"><img src="docs/mk-09.jpg" alt="Kalimat yang mengubah segalanya"><br><sub>9. Kalimat yang mengubah segalanya</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="docs/mk-10.jpg" alt="Doa sang ibu"><br><sub>10. Doa sang ibu</sub></td>
+<td width="33%"><img src="docs/mk-11.jpg" alt="Malin membatu"><br><sub>11. Malin membatu</sub></td>
+<td width="33%"><img src="docs/mk-12.jpg" alt="Penutup"><br><sub>12. Penutup</sub></td>
+</tr>
+</table>
+
+Semua gambar dan video adalah ilustrasi AI.
 
 ## Yang dikerjakan skill ini
 
@@ -84,6 +115,8 @@ Bikin film legenda Sangkuriang 2 menit, rasio 21:9, musik Sunda, pakai narator.
 Agent akan menyebut perkiraan waktu dan biaya, mengetes **satu** klip dulu, dan menunggu persetujuan sebelum membuat sisanya.
 
 ## Contoh di dalam repo
+
+![Enam bingkai dari film contoh lain](docs/contoh.jpg)
 
 Tiap contoh adalah film lengkap sebagai data (arahan, susunan, partitur), tanpa media.
 

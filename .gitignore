@@ -10,6 +10,7 @@ __pycache__/
 *.png
 *.jpg
 !docs/*.jpg
+!docs/*.mp4
 klip-id*.json
 # rahasia: jangan pernah masuk repo
 .env

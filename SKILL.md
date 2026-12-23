@@ -4,7 +4,7 @@ description: Bikin film sinematik 60 detik sampai 10 menit (sejarah, kerajaan, t
 license: MIT
 compatibility: Butuh komputer dengan Node 18+, Python 3, ffmpeg, Chrome atau Chromium, dan paket puppeteer-core, serta akses jaringan ke endpoint kompatibel OpenAI yang punya model video, gambar, dan teks. Agent yang tidak bisa menjalankan perintah (asisten obrolan) memakai OBROLAN.md: ia menulis data filmnya, perakitan dijalankan di komputer.
 metadata:
-  version: "1.7.0"
+  version: "1.7.1"
   language: id
 ---
 

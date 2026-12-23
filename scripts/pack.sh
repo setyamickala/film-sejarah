@@ -43,5 +43,5 @@ print('ok: %s, %d potongan, %d klip, %d gambar, semua arahan ada' % (n, len(P), 
 PY
   mkdir -p "$T/m-$n/work"; cp "$d/film.json" "$d/musik.cjs" "$T/m-$n/"; [ -f "$d/work/jadwal.json" ] && cp "$d/work/jadwal.json" "$T/m-$n/work/"; node "$SK/kit/musik.cjs" "$T/m-$n" >/dev/null; [ -s "$T/m-$n/audio/music-raw.wav" ] && echo "ok: partitur $n menghasilkan audio"; done
 mkdir "$T/$NAME"; (cd "$SK" && tar cf - --exclude=.git --exclude=node_modules --exclude=__pycache__ --exclude='*.zip' --exclude='*.mp4' --exclude='*.wav' --exclude='*.png' --exclude='*.jpg' --exclude=.DS_Store .) | (cd "$T/$NAME" && tar xf -)
-if [ -d "$SK/docs" ]; then mkdir "$T/$NAME/docs"; cp "$SK"/docs/*.jpg "$T/$NAME/docs/"; fi; Z="$OUT/$NAME-v$V.zip"; rm -f "$Z"; (cd "$T" && zip -qr "$Z" "$NAME")
+if [ -d "$SK/docs" ]; then mkdir -p "$T/$NAME/docs"; rm -f "$T/$NAME"/docs/*.webp "$T/$NAME"/docs/*.gif; cp "$SK"/docs/*.jpg "$T/$NAME/docs/"; fi; Z="$OUT/$NAME-v$V.zip"; rm -f "$Z"; (cd "$T" && zip -qr "$Z" "$NAME")
 echo "ok: $Z ($(du -h "$Z" | cut -f1), $(unzip -l "$Z" | tail -1 | awk '{print $2}') file)"

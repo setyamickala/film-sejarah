@@ -1,0 +1,848 @@
+[
+{
+"id": "S01",
+"a": 0.0,
+"b": 9.541666666666666,
+"suasana": "sakral",
+"nar": 0.6,
+"nar_lama": 6.83,
+"teks": "Jauh sebelum manusia mencatat waktu, di atas awan berdirilah kayangan, negeri para dewa."
+},
+{
+"id": "S02",
+"a": 9.541666666666666,
+"b": 17.041666666666668,
+"suasana": "sakral",
+"nar": 10.142,
+"nar_lama": 4.767,
+"teks": "Dua di antara mereka berbuat salah. Kesalahan yang tak terampuni."
+},
+{
+"id": "S03",
+"a": 17.041666666666668,
+"b": 23.166666666666668,
+"suasana": "tegang",
+"nar": 17.642,
+"nar_lama": 4.122,
+"teks": "Hukumannya: turun ke bumi, dan hidup sebagai binatang."
+},
+{
+"id": "S04",
+"a": 23.166666666666668,
+"b": 29.75,
+"suasana": "gelap",
+"nar": 23.767,
+"nar_lama": 4.326,
+"teks": "Sang dewa menjelma seekor anjing hitam. Namanya Tumang."
+},
+{
+"id": "S05",
+"a": 29.75,
+"b": 36.125,
+"suasana": "gelap",
+"nar": 30.35,
+"nar_lama": 4.12,
+"teks": "Sang dewi menjelma seekor babi hutan. Celeng Wayungyang."
+},
+{
+"id": "JUDUL",
+"a": 36.125,
+"b": 40.125,
+"suasana": "judul",
+"nar": null,
+"nar_lama": 0,
+"teks": ""
+},
+{
+"id": "S06",
+"a": 40.125,
+"b": 46.583333333333336,
+"suasana": "tenang",
+"nar": 40.725,
+"nar_lama": 4.28,
+"teks": "Suatu hari, seorang raja Sunda masuk ke hutan itu untuk berburu."
+},
+{
+"id": "S07",
+"a": 46.583333333333336,
+"b": 54.083333333333336,
+"suasana": "tenang",
+"nar": 47.183,
+"nar_lama": 5.316,
+"teks": "Tanpa sepengetahuan sang raja, sang celeng meminum air yang ia tinggalkan di tempurung."
+},
+{
+"id": "S08",
+"a": 54.083333333333336,
+"b": 62.458333333333336,
+"suasana": "sakral",
+"nar": 54.683,
+"nar_lama": 5.657,
+"teks": "Karena ia jelmaan dewi, saat itu juga ia mengandung dan melahirkan seorang bayi perempuan."
+},
+{
+"id": "S09",
+"a": 62.458333333333336,
+"b": 68.83333333333333,
+"suasana": "tenang",
+"nar": 63.058,
+"nar_lama": 4.225,
+"teks": "Sang raja mendengar tangis bayi, lalu menemukannya di antara semak."
+},
+{
+"id": "S10",
+"a": 68.83333333333333,
+"b": 75.66666666666667,
+"suasana": "megah",
+"nar": 69.433,
+"nar_lama": 4.006,
+"teks": "Bayi itu dibawanya pulang dan dibesarkannya sebagai putri sendiri."
+},
+{
+"id": "S11",
+"a": 75.66666666666667,
+"b": 82.0,
+"suasana": "tenang",
+"nar": 76.267,
+"nar_lama": 4.145,
+"teks": "Tak pernah ia tahu bahwa bayi itu memang darah dagingnya sendiri."
+},
+{
+"id": "S12",
+"a": 82.0,
+"b": 90.91666666666667,
+"suasana": "cinta",
+"nar": 82.6,
+"nar_lama": 6.567,
+"teks": "Tahun berganti. Bayi itu tumbuh menjadi Dayang Sumbi. Kecantikannya termasyhur di seluruh negeri."
+},
+{
+"id": "S13",
+"a": 90.91666666666667,
+"b": 96.58333333333333,
+"suasana": "megah",
+"nar": 91.517,
+"nar_lama": 2.846,
+"teks": "Raja dan pangeran berdatangan untuk meminangnya."
+},
+{
+"id": "S14",
+"a": 96.58333333333333,
+"b": 102.08333333333333,
+"suasana": "tegang",
+"nar": 97.183,
+"nar_lama": 3.522,
+"teks": "Ketika tak seorang pun dipilih, mereka pun saling berperang."
+},
+{
+"id": "S15",
+"a": 102.08333333333333,
+"b": 108.70833333333333,
+"suasana": "tenang",
+"nar": 102.683,
+"nar_lama": 4.458,
+"teks": "Dayang Sumbi memilih menyendiri dan menenun di sebuah pondok di tepi hutan."
+},
+{
+"id": "S16",
+"a": 108.70833333333333,
+"b": 114.375,
+"suasana": "tenang",
+"nar": 109.308,
+"nar_lama": 3.489,
+"teks": "Suatu siang, gulungan benangnya jatuh dari beranda."
+},
+{
+"id": "S17",
+"a": 114.375,
+"b": 122.04166666666667,
+"suasana": "tegang",
+"nar": 114.975,
+"nar_lama": 5.696,
+"teks": "Enggan turun, ia bersumpah. Jika yang mengembalikannya perempuan, akan kujadikan saudara."
+},
+{
+"id": "S18",
+"a": 122.04166666666667,
+"b": 126.70833333333333,
+"suasana": "tegang",
+"nar": 122.642,
+"nar_lama": 2.693,
+"teks": "Jika laki-laki, akan kujadikan suami."
+},
+{
+"id": "S19",
+"a": 126.70833333333333,
+"b": 132.58333333333334,
+"suasana": "gelap",
+"nar": 127.308,
+"nar_lama": 3.633,
+"teks": "Yang datang membawanya justru seekor anjing. Tumang."
+},
+{
+"id": "S20",
+"a": 132.58333333333334,
+"b": 138.70833333333334,
+"suasana": "sedih",
+"nar": 133.183,
+"nar_lama": 3.492,
+"teks": "Sumpah telah terucap. Dayang Sumbi pun menepatinya."
+},
+{
+"id": "S21",
+"a": 138.70833333333334,
+"b": 144.66666666666666,
+"suasana": "tegang",
+"nar": 139.308,
+"nar_lama": 3.99,
+"teks": "Mendengar putrinya bersuamikan seekor anjing, murkalah sang raja."
+},
+{
+"id": "S22",
+"a": 144.66666666666666,
+"b": 150.875,
+"suasana": "sedih",
+"nar": 145.267,
+"nar_lama": 3.568,
+"teks": "Dayang Sumbi diusirnya dari istana untuk selama-lamanya."
+},
+{
+"id": "S23",
+"a": 150.875,
+"b": 157.04166666666666,
+"suasana": "tenang",
+"nar": 151.475,
+"nar_lama": 3.989,
+"teks": "Di tengah hutan, pondok sederhana itulah yang menjadi rumah mereka."
+},
+{
+"id": "S24",
+"a": 157.04166666666666,
+"b": 162.125,
+"suasana": "sakral",
+"nar": 157.642,
+"nar_lama": 2.368,
+"teks": "Namun, Tumang bukan anjing biasa."
+},
+{
+"id": "S25",
+"a": 162.125,
+"b": 169.58333333333334,
+"suasana": "sakral",
+"nar": 162.725,
+"nar_lama": 4.722,
+"teks": "Setiap bulan purnama, Tumang kembali ke wujud aslinya, seorang dewa."
+},
+{
+"id": "S26",
+"a": 169.58333333333334,
+"b": 177.125,
+"suasana": "cinta",
+"nar": 170.183,
+"nar_lama": 5.203,
+"teks": "Mereka pun menikah. Lalu lahirlah seorang anak laki-laki bernama Sangkuriang."
+},
+{
+"id": "S27",
+"a": 177.125,
+"b": 183.45833333333334,
+"suasana": "riang",
+"nar": 177.725,
+"nar_lama": 4.335,
+"teks": "Sangkuriang tumbuh kuat dan lincah. Tumang selalu menemaninya."
+},
+{
+"id": "S28",
+"a": 183.45833333333334,
+"b": 190.66666666666666,
+"suasana": "tenang",
+"nar": 184.058,
+"nar_lama": 5.059,
+"teks": "Namun, ibunya menyimpan satu rahasia. Anjing itu adalah ayahnya."
+},
+{
+"id": "S29",
+"a": 190.66666666666666,
+"b": 196.375,
+"suasana": "tenang",
+"nar": 191.267,
+"nar_lama": 3.556,
+"teks": "Suatu hari, Dayang Sumbi meminta dibawakan hati rusa."
+},
+{
+"id": "S30",
+"a": 196.375,
+"b": 201.20833333333334,
+"suasana": "riang",
+"nar": 196.975,
+"nar_lama": 2.841,
+"teks": "Sangkuriang pun berangkat berburu bersama Tumang."
+},
+{
+"id": "S31",
+"a": 201.20833333333334,
+"b": 206.79166666666666,
+"suasana": "tenang",
+"nar": 201.808,
+"nar_lama": 3.434,
+"teks": "Sehari penuh berlalu. Tak seekor rusa pun tampak."
+},
+{
+"id": "S32",
+"a": 206.79166666666666,
+"b": 215.0,
+"suasana": "tegang",
+"nar": 207.392,
+"nar_lama": 6.213,
+"teks": "Lalu muncullah seekor babi hutan. Sangkuriang tak tahu, itulah neneknya sendiri."
+},
+{
+"id": "S33",
+"a": 215.0,
+"b": 221.375,
+"suasana": "tegang",
+"nar": 215.6,
+"nar_lama": 4.38,
+"teks": "Tumang tahu. Ia menghalangi Sangkuriang dan tak mau mengejar."
+},
+{
+"id": "S34",
+"a": 221.375,
+"b": 228.25,
+"suasana": "gelap",
+"nar": 221.975,
+"nar_lama": 4.624,
+"teks": "Karena kesal, Sangkuriang melepaskan anak panah. Tumang pun tewas."
+},
+{
+"id": "S35",
+"a": 228.25,
+"b": 236.25,
+"suasana": "gelap",
+"nar": 228.85,
+"nar_lama": 5.729,
+"teks": "Takut pulang dengan tangan hampa, ia membawa hati anjing itu dan mengakuinya sebagai hati rusa."
+},
+{
+"id": "S36",
+"a": 236.25,
+"b": 241.20833333333334,
+"suasana": "tenang",
+"nar": 236.85,
+"nar_lama": 2.796,
+"teks": "Dengan gembira, Dayang Sumbi memasaknya."
+},
+{
+"id": "S37",
+"a": 241.20833333333334,
+"b": 247.0,
+"suasana": "tegang",
+"nar": 241.808,
+"nar_lama": 3.815,
+"teks": "Seusai makan, ia memanggil Tumang. Tak ada yang datang."
+},
+{
+"id": "S38",
+"a": 247.0,
+"b": 252.08333333333334,
+"suasana": "sedih",
+"nar": 247.6,
+"nar_lama": 2.45,
+"teks": "Akhirnya, Sangkuriang pun mengaku."
+},
+{
+"id": "S39",
+"a": 252.08333333333334,
+"b": 259.125,
+"suasana": "tegang",
+"nar": 252.683,
+"nar_lama": 5.077,
+"teks": "Dayang Sumbi tak kuasa menahan murka. Dipukulnya kepala sang anak dengan centong."
+},
+{
+"id": "S40",
+"a": 259.125,
+"b": 266.75,
+"suasana": "sedih",
+"nar": 259.725,
+"nar_lama": 5.009,
+"teks": "Sangkuriang berlari ke dalam hutan, membawa luka yang kelak membekas seumur hidup."
+},
+{
+"id": "S41",
+"a": 266.75,
+"b": 273.75,
+"suasana": "sedih",
+"nar": 267.35,
+"nar_lama": 4.384,
+"teks": "Dayang Sumbi mencari dan memanggil-manggil. Putranya hilang tanpa jejak."
+},
+{
+"id": "S42",
+"a": 273.75,
+"b": 281.2083333333333,
+"suasana": "sakral",
+"nar": 274.35,
+"nar_lama": 4.756,
+"teks": "Penuh sesal, ia berdoa agar kelak dipertemukan kembali dengan putranya."
+},
+{
+"id": "S43",
+"a": 281.2083333333333,
+"b": 286.5,
+"suasana": "tenang",
+"nar": 281.808,
+"nar_lama": 3.129,
+"teks": "Ia bersumpah tak akan pernah lagi makan daging."
+},
+{
+"id": "S44",
+"a": 286.5,
+"b": 294.75,
+"suasana": "sakral",
+"nar": 287.1,
+"nar_lama": 5.515,
+"teks": "Para dewa menjawabnya dengan satu anugerah. Kecantikan yang tak akan pernah pudar."
+},
+{
+"id": "S45",
+"a": 294.75,
+"b": 301.4166666666667,
+"suasana": "sedih",
+"nar": 295.35,
+"nar_lama": 4.025,
+"teks": "Jauh di balik gunung, Sangkuriang kehilangan seluruh ingatannya."
+},
+{
+"id": "S46",
+"a": 301.4166666666667,
+"b": 306.4166666666667,
+"suasana": "tenang",
+"nar": 302.017,
+"nar_lama": 2.833,
+"teks": "Seorang pertapa bijak merawat dan mengasuhnya."
+},
+{
+"id": "S47",
+"a": 306.4166666666667,
+"b": 312.9166666666667,
+"suasana": "kerja",
+"nar": 307.017,
+"nar_lama": 4.797,
+"teks": "Dari sang pertapa, ia belajar ilmu bela diri dan ilmu yang tak kasatmata."
+},
+{
+"id": "S48",
+"a": 312.9166666666667,
+"b": 320.9166666666667,
+"suasana": "megah",
+"nar": 313.517,
+"nar_lama": 5.179,
+"teks": "Tahun demi tahun berlalu. Anak itu tumbuh menjadi pemuda gagah dan sakti."
+},
+{
+"id": "S49",
+"a": 320.9166666666667,
+"b": 326.5833333333333,
+"suasana": "tenang",
+"nar": 321.517,
+"nar_lama": 3.499,
+"teks": "Ia berpamitan kepada gurunya, lalu pergi mengembara."
+},
+{
+"id": "S50",
+"a": 326.5833333333333,
+"b": 335.1666666666667,
+"suasana": "megah",
+"nar": 327.183,
+"nar_lama": 5.753,
+"teks": "Langkahnya membawanya kembali ke hutan tempat ia lahir. Hutan itu tak lagi ia kenali."
+},
+{
+"id": "S51",
+"a": 335.1666666666667,
+"b": 341.125,
+"suasana": "cinta",
+"nar": 335.767,
+"nar_lama": 3.609,
+"teks": "Di sana tinggal seorang perempuan yang tak tersentuh waktu."
+},
+{
+"id": "S52",
+"a": 341.125,
+"b": 346.5833333333333,
+"suasana": "cinta",
+"nar": 341.725,
+"nar_lama": 3.104,
+"teks": "Mereka bertemu. Keduanya tak saling mengenali."
+},
+{
+"id": "S53",
+"a": 346.5833333333333,
+"b": 351.7083333333333,
+"suasana": "cinta",
+"nar": 347.183,
+"nar_lama": 2.784,
+"teks": "Sekali pandang, Sangkuriang pun terpikat."
+},
+{
+"id": "S54",
+"a": 351.7083333333333,
+"b": 356.9166666666667,
+"suasana": "cinta",
+"nar": 352.308,
+"nar_lama": 2.845,
+"teks": "Hari demi hari, ia datang menemuinya."
+},
+{
+"id": "S55",
+"a": 356.9166666666667,
+"b": 363.2083333333333,
+"suasana": "cinta",
+"nar": 357.517,
+"nar_lama": 3.937,
+"teks": "Hingga suatu hari, ia meminta Dayang Sumbi menjadi istrinya."
+},
+{
+"id": "S56",
+"a": 363.2083333333333,
+"b": 368.4166666666667,
+"suasana": "cinta",
+"nar": 363.808,
+"nar_lama": 2.854,
+"teks": "Dayang Sumbi hanya tersenyum, lalu berlalu."
+},
+{
+"id": "S57",
+"a": 368.4166666666667,
+"b": 372.4166666666667,
+"suasana": "tenang",
+"nar": 369.017,
+"nar_lama": 1.822,
+"teks": "Sangkuriang tak juga menyerah."
+},
+{
+"id": "S58",
+"a": 372.4166666666667,
+"b": 380.7916666666667,
+"suasana": "cinta",
+"nar": 373.017,
+"nar_lama": 6.005,
+"teks": "Suatu malam di beranda, saat Sangkuriang melepas ikat kepala, Dayang Sumbi merapikan rambutnya."
+},
+{
+"id": "S59",
+"a": 380.7916666666667,
+"b": 386.9583333333333,
+"suasana": "tegang",
+"nar": 381.392,
+"nar_lama": 4.167,
+"teks": "Di kepala pemuda itu tampak bekas luka. Luka yang ia kenal."
+},
+{
+"id": "S60",
+"a": 386.9583333333333,
+"b": 391.4583333333333,
+"suasana": "gelap",
+"nar": 387.558,
+"nar_lama": 2.243,
+"teks": "Pemuda itulah putranya yang hilang."
+},
+{
+"id": "S61",
+"a": 391.4583333333333,
+"b": 398.2916666666667,
+"suasana": "sedih",
+"nar": 392.058,
+"nar_lama": 4.213,
+"teks": "Dayang Sumbi menolak lamaran itu, lalu mengungkapkan yang sebenarnya."
+},
+{
+"id": "S62",
+"a": 398.2916666666667,
+"b": 405.4583333333333,
+"suasana": "tegang",
+"nar": 398.892,
+"nar_lama": 5.184,
+"teks": "Namun, Sangkuriang tak percaya. Ia tetap bersikukuh menikahinya."
+},
+{
+"id": "S63",
+"a": 405.4583333333333,
+"b": 411.0833333333333,
+"suasana": "tegang",
+"nar": 406.058,
+"nar_lama": 3.646,
+"teks": "Maka, Dayang Sumbi mengajukan syarat yang mustahil."
+},
+{
+"id": "S64",
+"a": 411.0833333333333,
+"b": 420.25,
+"suasana": "megah",
+"nar": 411.683,
+"nar_lama": 6.367,
+"teks": "Bendunglah Sungai Citarum menjadi telaga. Buatlah sebuah perahu besar. Semua dalam satu malam."
+},
+{
+"id": "S65",
+"a": 420.25,
+"b": 425.8333333333333,
+"suasana": "megah",
+"nar": 420.85,
+"nar_lama": 2.786,
+"teks": "Tanpa ragu, Sangkuriang menyanggupinya."
+},
+{
+"id": "S66",
+"a": 425.8333333333333,
+"b": 431.7916666666667,
+"suasana": "kerja",
+"nar": 426.433,
+"nar_lama": 4.246,
+"teks": "Malam itu, dengan ilmunya, ia memanggil para makhluk halus."
+},
+{
+"id": "S67",
+"a": 431.7916666666667,
+"b": 437.9583333333333,
+"suasana": "kerja",
+"nar": 432.392,
+"nar_lama": 4.447,
+"teks": "Mereka berdatangan dari hutan, dari sungai, dari perut bumi."
+},
+{
+"id": "S68",
+"a": 437.9583333333333,
+"b": 443.25,
+"suasana": "kerja",
+"nar": 438.558,
+"nar_lama": 3.591,
+"teks": "Batu demi batu, Sungai Citarum mulai terbendung."
+},
+{
+"id": "S69",
+"a": 443.25,
+"b": 448.8333333333333,
+"suasana": "kerja",
+"nar": 443.85,
+"nar_lama": 3.896,
+"teks": "Di sebelah timur, Sangkuriang menebang sebatang pohon raksasa."
+},
+{
+"id": "S70",
+"a": 448.8333333333333,
+"b": 457.0,
+"suasana": "megah",
+"nar": 449.433,
+"nar_lama": 5.357,
+"teks": "Tunggulnya kelak menjadi Bukit Tunggul. Dahan dan rantingnya menjadi Gunung Burangrang."
+},
+{
+"id": "S71",
+"a": 457.0,
+"b": 462.9166666666667,
+"suasana": "kerja",
+"nar": 457.6,
+"nar_lama": 4.19,
+"teks": "Dari batang pohon itu, mulailah terbentuk sebuah perahu besar."
+},
+{
+"id": "S72",
+"a": 462.9166666666667,
+"b": 465.5,
+"suasana": "kerja",
+"nar": null,
+"nar_lama": 0,
+"teks": ""
+},
+{
+"id": "S73",
+"a": 465.5,
+"b": 474.25,
+"suasana": "tegang",
+"nar": 466.1,
+"nar_lama": 6.753,
+"teks": "Dari jauh, Dayang Sumbi melihat semuanya. Perahu hampir jadi. Air sungai siap dialirkan."
+},
+{
+"id": "S74",
+"a": 474.25,
+"b": 479.625,
+"suasana": "tegang",
+"nar": 474.85,
+"nar_lama": 3.378,
+"teks": "Ia harus bertindak sebelum fajar yang sesungguhnya tiba."
+},
+{
+"id": "S75",
+"a": 479.625,
+"b": 487.375,
+"suasana": "sakral",
+"nar": 480.225,
+"nar_lama": 5.036,
+"teks": "Di bukit sebelah timur, ia membentangkan boeh rarang, kain putih tenunannya."
+},
+{
+"id": "S76",
+"a": 487.375,
+"b": 493.125,
+"suasana": "sakral",
+"nar": 487.975,
+"nar_lama": 3.019,
+"teks": "Kain itu bercahaya bagai fajar yang merekah."
+},
+{
+"id": "S77",
+"a": 493.125,
+"b": 498.375,
+"suasana": "kerja",
+"nar": 493.725,
+"nar_lama": 3.542,
+"teks": "Lalu, berulang kali ia memukulkan alu ke lesung."
+},
+{
+"id": "S78",
+"a": 498.375,
+"b": 503.3333333333333,
+"suasana": "tegang",
+"nar": 498.975,
+"nar_lama": 2.961,
+"teks": "Ayam-ayam jantan terbangun, lalu berkokok."
+},
+{
+"id": "S79",
+"a": 503.3333333333333,
+"b": 511.2916666666667,
+"suasana": "gelap",
+"nar": 503.933,
+"nar_lama": 5.715,
+"teks": "Para makhluk halus mengira pagi telah tiba. Ketakutan, mereka berlari kembali ke dalam bumi."
+},
+{
+"id": "S80",
+"a": 511.2916666666667,
+"b": 517.9166666666666,
+"suasana": "sedih",
+"nar": 511.892,
+"nar_lama": 3.991,
+"teks": "Pekerjaan pun terhenti. Padahal, tinggal sedikit lagi."
+},
+{
+"id": "S81",
+"a": 517.9166666666666,
+"b": 521.4166666666666,
+"suasana": "tegang",
+"nar": 518.517,
+"nar_lama": 1.5,
+"teks": "Sangkuriang murka."
+},
+{
+"id": "S82",
+"a": 521.4166666666666,
+"b": 528.75,
+"suasana": "kerja",
+"nar": 522.017,
+"nar_lama": 5.615,
+"teks": "Ia menjebol bendungan, lalu melempar sumbatnya jauh ke timur. Jadilah Gunung Manglayang."
+},
+{
+"id": "S83",
+"a": 528.75,
+"b": 534.7916666666666,
+"suasana": "megah",
+"nar": 529.35,
+"nar_lama": 3.227,
+"teks": "Lalu ditendangnya perahu besar itu hingga tertelungkup."
+},
+{
+"id": "S84",
+"a": 534.7916666666666,
+"b": 540.8333333333334,
+"suasana": "megah",
+"nar": 535.392,
+"nar_lama": 3.247,
+"teks": "Perahu itu menjelma gunung. Tangkuban Perahu."
+},
+{
+"id": "S85",
+"a": 540.8333333333334,
+"b": 546.0,
+"suasana": "tegang",
+"nar": 541.433,
+"nar_lama": 3.193,
+"teks": "Amarahnya belum reda. Dikejarnya Dayang Sumbi."
+},
+{
+"id": "S86",
+"a": 546.0,
+"b": 554.0,
+"suasana": "sakral",
+"nar": 546.6,
+"nar_lama": 5.291,
+"teks": "Di sebuah bukit, ketika hampir tertangkap, Dayang Sumbi memohon pertolongan Sang Hyang."
+},
+{
+"id": "S87",
+"a": 554.0,
+"b": 562.0,
+"suasana": "sakral",
+"nar": 554.6,
+"nar_lama": 5.261,
+"teks": "Ia pun menjelma setangkai bunga jaksi. Bukit itu kini bernama Gunung Putri."
+},
+{
+"id": "S88",
+"a": 562.0,
+"b": 568.2916666666666,
+"suasana": "sedih",
+"nar": 562.6,
+"nar_lama": 3.681,
+"teks": "Sangkuriang terus mencari, tetapi tak pernah menemukannya."
+},
+{
+"id": "S89",
+"a": 568.2916666666666,
+"b": 574.0416666666666,
+"suasana": "sakral",
+"nar": 568.892,
+"nar_lama": 3.014,
+"teks": "Di Ujung Berung, ia pun lenyap ke alam gaib."
+},
+{
+"id": "S90",
+"a": 574.0416666666666,
+"b": 582.75,
+"suasana": "megah",
+"nar": 574.642,
+"nar_lama": 5.909,
+"teks": "Danau itu telah lama surut. Di dasarnya kini berdiri sebuah kota bernama Bandung."
+},
+{
+"id": "S91",
+"a": 582.75,
+"b": 590.4583333333334,
+"suasana": "megah",
+"nar": 583.35,
+"nar_lama": 4.877,
+"teks": "Dan di sebelah utaranya, perahu itu masih tertelungkup hingga hari ini."
+},
+{
+"id": "JUDUL2",
+"a": 590.4583333333334,
+"b": 594.0416666666666,
+"suasana": "judul",
+"nar": null,
+"nar_lama": 0,
+"teks": ""
+},
+{
+"id": "AKHIR",
+"a": 594.0416666666666,
+"b": 600.0,
+"suasana": "akhir",
+"nar": null,
+"nar_lama": 0,
+"teks": ""
+}
+]

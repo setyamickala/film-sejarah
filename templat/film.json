@@ -1,0 +1,19 @@
+{
+  "judul": "JUDUL FILM",
+  "fps": 24,
+  "detik": 20,
+  "tampilan": {"rasio": 2.39},
+  "hantam": [[7.0, 0.7, 1.0]],
+  "potong": [
+    {"a": 0, "b": 1.2, "jenis": "kartu", "kecil": "TEMPAT, TAHUN"},
+    {"a": 1.2, "b": 5.2, "jenis": "klip", "klip": "A", "geser": 4, "fi": 1.0, "fo": 0.35},
+    {"a": 5.2, "b": 7.0, "jenis": "kartu", "baris": ["SATU KALIMAT PENDEK."]},
+    {"a": 7.0, "b": 9.5, "jenis": "judul", "teks": "JUDUL", "kecil": "KETERANGAN JUDUL"},
+    {"a": 9.5, "b": 13.5, "jenis": "klip", "klip": "A", "geser": 60, "laju": 0.6, "sup": ["NAMA TOKOH", "Keterangan singkat"]},
+    {"a": 13.5, "b": 17.0, "jenis": "diam", "img": "C", "z": [1.0, 1.07], "sapu": 1},
+    {"a": 17.0, "b": 20, "jenis": "akhir", "teks": "JUDUL", "kecil": "Kalimat penutup.", "tanda": "NAMA SERI · BAGIAN 1"}
+  ],
+  "teks": [
+    [14.0, 16.8, "baris", "TEKS DI ATAS ADEGAN|BOLEH DUA BARIS.", "KETERANGAN KECIL"]
+  ]
+}

@@ -1,0 +1,20 @@
+# hasil kerja, bukan sumber
+node_modules/
+package-lock.json
+__pycache__/
+*.zip
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+!docs/*.jpg
+klip-id*.json
+# rahasia: jangan pernah masuk repo
+.env
+.env.*
+*.pem
+*.key
+# sistem
+.DS_Store

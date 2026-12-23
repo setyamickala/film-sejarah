@@ -1,0 +1,16 @@
+# Salin isi ini ke file bernama .env di folder proyek, lalu ISI SENDIRI kuncinya. Agent tidak mengisi kunci.
+# Pilih SATU dari dua cara.
+
+# Cara 1: API resmi Meta (dev.meta.ai). klip.py memakai "duration" dan "ratio", model muse-video-2.0.
+# MODEL_API_KEY=
+
+# Cara 2: perantara kompatibel OpenAI. klip.py memakai "seconds".
+OPENAI_API_KEY=
+OPENAI_BASE_URL=
+# Nama model mengikuti perantara yang dipakai. Ini nama di perantara tempat skill ini dibuat.
+OPENAI_VIDEO_MODEL=mai/muse-video-2.0
+OPENAI_IMAGE_MODEL=oai/gpt-image-2.6-sunburst
+OPENAI_TEXT_MODEL=oai/gpt-6.3-astra
+
+# Paksa dialek API video kalau pilihan otomatis salah: meta atau openai
+# VIDEO_API=

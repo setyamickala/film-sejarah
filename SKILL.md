@@ -1,6 +1,7 @@
 ---
 name: film-sejarah
 description: Bikin film sinematik 60 detik sampai 10 menit (sejarah, kerajaan, tokoh, legenda, budaya) dari klip video AI, dari cek fakta sampai MP4 siap unggah. Klip dibuat model video (bawaan Muse) dan gambar oleh model gambar lewat endpoint kompatibel OpenAI; potongan, teks, gerak lambat, kartu judul, musik gamelan, musik Sunda atau musik trailer, narator, campuran suara, dan render dikerjakan kode. Tiga bentuk: cerita bertulis (teks di atas adegan), trailer bioskop (adegan bersih, kartu hitam, judul menghantam), dan film panjang yang dipandu narator. Pakai saat user minta video sinematik bertema sejarah, kerajaan atau legenda, trailer film, "bikin kayak video Mataram / Giyanti / Sambernyawa / Sangkuriang", lanjutan seri, atau memperbaiki adegan, teks, atau musik film seperti ini.
+license: MIT
 compatibility: Butuh komputer dengan Node 18+, Python 3, ffmpeg, Chrome atau Chromium, dan paket puppeteer-core, serta akses jaringan ke endpoint kompatibel OpenAI yang punya model video, gambar, dan teks. Agent yang tidak bisa menjalankan perintah (asisten obrolan) memakai OBROLAN.md: ia menulis data filmnya, perakitan dijalankan di komputer.
 metadata:
   version: "1.5.1"

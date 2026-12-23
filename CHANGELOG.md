@@ -2,6 +2,7 @@
 
 ## 1.5.1
 - Siap untuk GitHub: README baru (cara pasang Claude Code, Muse Code, OpenAI Codex), `package.json` untuk perender, `.gitignore`, gambar contoh di `docs/`.
+- Lisensi MIT.
 - Deskripsi skill menyebut film 60 detik sampai 10 menit dan narator.
 
 ## 1.5.0

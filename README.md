@@ -120,6 +120,10 @@ Laporan dari yang mencoba di agent atau sistem lain sangat diterima lewat Issues
 - Wajah tokoh sejarah digambar dari belakang, siluet, atau dalam bayangan.
 - Hasilnya adalah **ilustrasi AI**. Tulis keterangan itu saat mengunggah.
 
+## Lisensi
+
+[MIT](LICENSE). Bebas dipakai, diubah, dan disebarkan dengan tetap mencantumkan keterangan hak cipta. Lisensi ini berlaku untuk kode dan petunjuk di repo ini; film yang kamu buat dengannya adalah milikmu, dan tunduk pada ketentuan penyedia model yang kamu pakai.
+
 ## Isi repo
 
 `SKILL.md` petunjuk utama · `AGENTS.md` pintu masuk untuk agent yang membaca AGENTS.md · `OBROLAN.md` versi tempel · `kit/` mesin film, pustaka bunyi, perender · `scripts/` klip, gambar, siapkan, narasi, campur, cek · `panduan/` cerita, arahan, data film, musik, pemeriksaan · `contoh/` lima film · `templat/` proyek kosong.
